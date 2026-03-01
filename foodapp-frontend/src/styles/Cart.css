@@ -1,0 +1,146 @@
+.cart-wrapper {
+  min-height: 100vh;
+  padding: 40px 60px;
+  background: linear-gradient(135deg, #fff5f2, #ffe8e1);
+  font-family: "Poppins", sans-serif;
+}
+
+.cart-wrapper h2 {
+  margin-bottom: 30px;
+  color: #ff4b2b;
+}
+
+/* ===== LAYOUT ===== */
+.cart-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+/* ===== CART ITEMS ===== */
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.cart-card:hover {
+  transform: translateY(-5px);
+}
+
+.cart-card h4 {
+  margin-bottom: 6px;
+}
+
+.price {
+  font-weight: 600;
+  color: #ff4b2b;
+}
+
+/* REMOVE BUTTON */
+.remove-btn {
+  padding: 8px 14px;
+  background: #e84118;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background: #c23616;
+}
+
+/* ===== SUMMARY ===== */
+.cart-summary {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  height: fit-content;
+}
+
+.cart-summary h3 {
+  margin-bottom: 15px;
+}
+
+.total-price {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #ff4b2b;
+}
+
+/* ORDER BUTTON */
+.order-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  border: none;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(255, 75, 43, 0.3);
+}
+
+/* BACK BUTTON */
+.back-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  background: #ddd;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #ccc;
+}
+
+/* ===== EMPTY CART ===== */
+.cart-empty {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fff5f2, #ffe8e1);
+  font-family: "Poppins", sans-serif;
+}
+
+.cart-empty button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ff4b2b;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .cart-content {
+    grid-template-columns: 1fr;
+  }
+}
